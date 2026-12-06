@@ -4,7 +4,7 @@
 
 using namespace std;
 
-#define BLUR_SIZE 3
+#define BLUR_SIZE 5
 
 __global__ void image_to_blur(const unsigned char *d_image,
                                      unsigned char *output,
